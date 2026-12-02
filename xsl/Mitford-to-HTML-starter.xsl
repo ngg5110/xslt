@@ -24,7 +24,9 @@
                    </ol>
                -->
               <ol>
+                  <!-- VVV -->
                    <xsl:apply-templates select="descendant::listOrg"/>
+                  
                </ol> 
            </body> 
            
@@ -40,8 +42,8 @@
      <li>
      <xsl:apply-templates select="child::head"/>
          <ul>
-             
-             
+             <!-- VVV -->
+             <xsl:apply-templates select="org"/>
              
          </ul>
          
