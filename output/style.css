@@ -1,0 +1,48 @@
+head {
+    font-family: arial, helvetica, sans-serif;
+    display: inline;
+}
+
+cover {
+
+}
+
+title {
+
+}
+
+subtitle {
+
+}
+
+attribution {
+
+}
+
+body {
+    display: inline;
+    font-family: courier, fixed, monospace
+}
+
+p {
+    padding: 3em;
+}
+.QuestEvent {
+    color: green
+}
+
+.faction {
+    color: red
+}
+
+.character {
+    color: aqua
+}
+
+.location {
+    color: brown
+}
+
+
+
+
